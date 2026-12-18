@@ -1,0 +1,1 @@
+Place published homepage flyer images in this folder through the GitHub repository. In the admin portal, use a path such as assets/promotions/admissions-dec-2026.jpg. These files are served by GitHub Pages; they are not uploaded to Firebase Storage.
